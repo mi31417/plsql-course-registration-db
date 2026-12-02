@@ -56,13 +56,13 @@ END;
 ## Screenshots
 
 **Adding students with `Add_Student`**
-![Add_Student output](screenshots/01_add_student_output.png)
+![Add_Student output](add_student_output.png)
 
 **Enrolling students with `Enroll_Student`**
-![Enroll_Student output](screenshots/03_enroll_student_output.png)
+![Enroll_Student output](enroll_student_output.png)
 
 **Course averages with `course_average`**
-![Course average output](screenshots/08_course_average_output.png)
+![Course average output](course_average_output.png)
 ## Files
 
 - `course_registration.sql`: full script (tables, sequences, sample data, functions, procedures and test blocks)
